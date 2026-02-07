@@ -4,6 +4,8 @@
 
 **[Live Demo]([https://dayton-gyroscopic-yaeko.ngrok-free.dev/](https://relomind-private-2ri92brvd-dashs-projects-980e3d15.vercel.app/))**
 
+https://relomind-private-2ri92brvd-dashs-projects-980e3d15.vercel.app/
+
 NomadOS is a multi-agent AI web app that helps digital nomads navigate relocating to Japan. Six specialized agents (Visa, Housing, Finance, Community, Connectivity, Lifestyle) share a unified memory layer powered by [memU](https://github.com/NevaMind-AI/memU) — so you never repeat yourself and the system learns as you go.
 
 ![NomadOS](https://img.shields.io/badge/Next.js-14-black?logo=next.js) ![memU](https://img.shields.io/badge/memU-Memory_Framework-8B5CF6) ![Gemini](https://img.shields.io/badge/Google-Gemini-4285F4?logo=google)
