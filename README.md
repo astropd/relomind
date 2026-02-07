@@ -54,7 +54,7 @@ All agents ←→ memU Memory Layer ←→ Persistent Storage
 
 ```bash
 # Clone
-git clone https://github.com/dash/relomind.git
+git clone https://github.com/astropd/relomind.git
 cd relomind
 
 # Install
