@@ -2,7 +2,7 @@
 
 > Built for the **"Vibe Coding with Memory"** hackathon (TRAE x memU x Work≠Build x WaytoAGI)
 
-**[Live Demo](https://dayton-gyroscopic-yaeko.ngrok-free.dev/)**
+**[Live Demo]([https://dayton-gyroscopic-yaeko.ngrok-free.dev/](https://relomind-private-2ri92brvd-dashs-projects-980e3d15.vercel.app/))**
 
 NomadOS is a multi-agent AI web app that helps digital nomads navigate relocating to Japan. Six specialized agents (Visa, Housing, Finance, Community, Connectivity, Lifestyle) share a unified memory layer powered by [memU](https://github.com/NevaMind-AI/memU) — so you never repeat yourself and the system learns as you go.
 
